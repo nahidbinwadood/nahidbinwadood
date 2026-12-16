@@ -1,41 +1,73 @@
 <div align="center">
- 
-<img width="100%" src="https://github.com/nahidbinwadood/nahidbinwadood/blob/main/Blue%20Modern%20Corporate%20Staff%20Profile%20LinkedIn%20Banner.png" alt="cover" />
+  <img width="100%" src="ai_banner.png" alt="Akm Nahid Bin Wadood, Software Engineer building AI-powered applications" />
+
+  <br/><br/>
+
+  ![](https://komarev.com/ghpvc/?username=nahidbinwadood&label=Profile%20views&color=00b4d8&style=flat)
 </div>
 
-<h1 align="center">Hi 👋, I'm Akm Nahid Bin Wadood</h1>
+<br/>
 
-##  About Me
-As a junior frontend developer, I am proficient in both the front-end and back-end aspects of web development, capable of crafting dynamic and responsive websites from start to finish. With expertise in various programming languages, frameworks, and technologies, I possess the skills to bring concepts to life and deliver robust web solutions.
+```ts
+// developer.config.ts
+const developer = {
+  name:       "Akm Nahid Bin Wadood",
+  role:       "Software Engineer @ RootDevs",
+  location:   "Mirpur, Dhaka, Bangladesh 🇧🇩",
+  building:   ["RAG pipelines", "AI agents", "LLM-powered applications"],
+  exploring:  "Agentic AI & reliable AI in production",
+  goal:       "AI Engineer shipping intelligent products at scale",
+  openToWork: true,
+};
+```
 
+---
 
+### `$ whoami`
 
+> I'm a Software Engineer at RootDevs, focused on building **AI-powered applications**: retrieval-augmented generation (RAG) pipelines, AI agents, and AI-assisted tools that solve real problems for real users.
 
-##  Skills 
-<div align="left">
-    <img src="https://skillicons.dev/icons?i=react,bootstrap,html,css,vscode,github,figma,tailwind,git" />
-    <img src="https://skillicons.dev/icons?i=nodejs,javascript,express,firebase,mongodb" /><br>
+| | |
+|---|---|
+| 💼 **Role** | Software Engineer @ RootDevs |
+| 📍 **Based In** | Mirpur, Dhaka, Bangladesh |
+| 🧠 **Focus** | RAG, AI agents & LLM integration |
+| 🟢 **Status** | Open to AI engineering opportunities |
+| 📬 **Contact** | nahidbinwadood@gmail.com |
+
+---
+
+### `What I'm Into`
+
+| | |
+|---|---|
+| **🤖 Agentic AI** | Systems that can reason, use tools and complete real tasks on their own |
+| **🔎 Retrieval & Grounding** | RAG pipelines that give accurate answers from real data |
+| **✅ Reliable AI in Production** | Evaluation, guardrails and experiences people can actually trust |
+| **🚀 Experiment to Product** | Turning AI prototypes into fast, dependable applications |
+
+---
+
+### `Skills`
+
+**AI & LLM**
+<br/>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" /> <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" /> <img src="https://img.shields.io/badge/Vercel_AI_SDK-000000?style=for-the-badge&logo=vercel&logoColor=white" /> <img src="https://img.shields.io/badge/MCP-1A1A1A?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" /> <img src="https://img.shields.io/badge/RAG-00b4d8?style=for-the-badge&logoColor=white" />
+
+**Languages & Frameworks**
+<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,express,tailwind" />
+
+**Data & Tools**
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,git,github,vercel,docker,postman,figma,vscode" />
+
+---
+
+### `GitHub Stats`
+
+<div align="center">
+
+![](https://streak-stats.demolab.com/?user=nahidbinwadood&theme=dark&hide_border=false)
+
 </div>
-
-### Tools
-[![My Skills](https://skillicons.dev/icons?i=vscode,git,figma,github&perline=14)](https://mohitya.dev/tools)
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nahidbinwadood&label=Profile%20views&color=0e75b6&style=flat" alt="nahidbinwadood" /> </p>
-<h3 align="left">Contact</h3>
-<p align="left">
-<a href="https://fb.com/https://www.facebook.com/nahid.bin.w/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/nahid.bin.w/" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/akm-nahid-bin-wadood/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/akm-nahid-bin-wadood/" height="30" width="40" /></a>
-<a href="https://twitter.com/nahidbinwadood" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="nahidbinwadood" height="30" width="40" /></a>
-</p>
-
-
-<div align="start">
-
- 
- ## Progress:
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=nahidbinwadood&theme=algolia&hide_border=true)](https://git.io/streak-stats)
- 
-</div>
-
- 
